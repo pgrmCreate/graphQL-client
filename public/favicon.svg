@@ -1,0 +1,5 @@
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Apollo demo">
+  <rect width="64" height="64" rx="14" fill="#101828"/>
+  <path d="M18 44L29.5 18H35L46 44H39.5L37.3 38.4H26.8L24.6 44H18Z" fill="#F9FAFB"/>
+  <path d="M28.8 33.2H35.3L32.1 24.8L28.8 33.2Z" fill="#14B8A6"/>
+</svg>

@@ -1,0 +1,288 @@
+.app-shell {
+  min-height: 100vh;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 72px;
+  padding: 0 32px;
+  border-bottom: 1px solid #d9e0ea;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(12px);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  color: #ffffff;
+  background: #111827;
+  font-weight: 900;
+}
+
+.brand strong,
+.brand small {
+  display: block;
+}
+
+.brand small {
+  margin-top: 2px;
+  color: #667085;
+}
+
+.main-nav {
+  display: flex;
+  gap: 6px;
+}
+
+.main-nav a {
+  padding: 10px 12px;
+  border-radius: 8px;
+  color: #475467;
+  font-weight: 700;
+}
+
+.main-nav a.active {
+  color: #0f766e;
+  background: #d9f7f2;
+}
+
+.page {
+  width: min(1160px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0 64px;
+}
+
+.stack {
+  display: grid;
+  gap: 24px;
+}
+
+.page-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.eyebrow {
+  margin: 0 0 6px;
+  color: #0f766e;
+  font-size: 0.78rem;
+  font-weight: 900;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  margin-bottom: 0;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.05;
+}
+
+h2 {
+  margin-bottom: 10px;
+  line-height: 1.2;
+}
+
+.inline-status {
+  margin: 0;
+  color: #6b4f00;
+  font-weight: 700;
+}
+
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.article-card,
+.detail-main,
+.comments-panel,
+.article-form,
+.status-panel {
+  border: 1px solid #d9e0ea;
+  border-radius: 8px;
+  background: #ffffff;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.article-card {
+  display: grid;
+  gap: 24px;
+  min-height: 250px;
+  padding: 20px;
+}
+
+.article-card p:not(.article-meta) {
+  color: #475467;
+  line-height: 1.55;
+}
+
+.article-meta {
+  margin-bottom: 8px;
+  color: #667085;
+  font-size: 0.88rem;
+  font-weight: 800;
+}
+
+.article-actions,
+.detail-actions,
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+.likes {
+  display: inline-flex;
+  align-items: center;
+  min-height: 38px;
+  padding: 0 12px;
+  border: 1px solid #fedf89;
+  border-radius: 8px;
+  color: #93370d;
+  background: #fffbeb;
+  font-weight: 900;
+}
+
+.pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  color: #475467;
+  font-weight: 800;
+}
+
+.detail-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 24px;
+  align-items: start;
+}
+
+.detail-main,
+.comments-panel,
+.article-form,
+.status-panel {
+  padding: 24px;
+}
+
+.article-content {
+  color: #344054;
+  font-size: 1.1rem;
+  line-height: 1.7;
+}
+
+.comments-panel {
+  display: grid;
+  gap: 18px;
+}
+
+.comment-form,
+.article-form {
+  display: grid;
+  gap: 16px;
+}
+
+.comments-list {
+  display: grid;
+  gap: 12px;
+}
+
+.comment-item {
+  display: grid;
+  gap: 8px;
+  padding: 14px 0;
+  border-top: 1px solid #eaecf0;
+}
+
+.comment-item div {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.comment-item time,
+.muted {
+  color: #667085;
+}
+
+.text-danger {
+  justify-self: start;
+  min-height: auto;
+  padding: 0;
+  border: 0;
+  color: #b42318;
+  background: transparent;
+}
+
+.form-page {
+  max-width: 760px;
+}
+
+.form-page .page-heading {
+  margin-bottom: 24px;
+}
+
+.status-panel {
+  max-width: 680px;
+}
+
+.status-panel p {
+  color: #475467;
+}
+
+.status-action {
+  margin-top: 18px;
+}
+
+@media (max-width: 800px) {
+  .topbar,
+  .page-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .topbar {
+    padding: 16px;
+  }
+
+  .main-nav {
+    width: 100%;
+  }
+
+  .main-nav a {
+    flex: 1;
+    text-align: center;
+  }
+
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+}
